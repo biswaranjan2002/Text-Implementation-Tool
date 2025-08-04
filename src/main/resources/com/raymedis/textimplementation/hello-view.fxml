@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import com.raymedis.textimplementation.utils.CustomPane?>
+<?import javafx.scene.Group?>
+<StackPane maxHeight="800.0" maxWidth="1080.0" minHeight="800.0" minWidth="1080.0" prefHeight="800.0" prefWidth="1080.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.raymedis.textimplementation.TextToolController">
+   <children>
+      <VBox maxHeight="800.0" maxWidth="1080.0" minHeight="800.0" minWidth="1080.0" prefHeight="800.0" prefWidth="1080.0">
+         <children>
+            <VBox alignment="CENTER_LEFT" maxHeight="200.0" maxWidth="1080.0" minHeight="200.0" minWidth="1080.0" prefHeight="200.0" prefWidth="1080.0">
+               <children>
+                  <MenuButton alignment="CENTER" contentDisplay="CENTER" maxHeight="40.0" maxWidth="300.0" minHeight="40.0" minWidth="300.0" mnemonicParsing="false" prefHeight="40.0" prefWidth="300.0" text="MenuButton" textAlignment="CENTER">
+                    <items>
+                      <MenuItem fx:id="textLabelItem" mnemonicParsing="false" text="Text Label" />
+                    </items>
+                     <font>
+                        <Font size="17.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets left="40.0" />
+                     </VBox.margin>
+                  </MenuButton>
+               </children>
+               <opaqueInsets>
+                  <Insets />
+               </opaqueInsets>
+               <VBox.margin>
+                  <Insets />
+               </VBox.margin>
+            </VBox>
+             <Group fx:id="canvasGroup">
+                 <children>
+                     <CustomPane fx:id="customPane"></CustomPane>
+                     <Canvas fx:id="canvas" height="600.0" width="1080.0" />
+                 </children>
+             </Group>
+         </children>
+      </VBox>
+   </children>
+</StackPane>
